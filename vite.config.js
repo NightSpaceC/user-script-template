@@ -12,6 +12,7 @@ export default defineConfig({
         match: [],
         connect: [],
       },
+      clientAlias: '#GM',
     }),
   ],
   resolve: {

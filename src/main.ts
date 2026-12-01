@@ -1,2 +1,3 @@
-// eslint-disable-next-line no-console
-console.log('Hello world');
+import logger from '@/utils/logger.js';
+
+logger.info('Hello world!');
